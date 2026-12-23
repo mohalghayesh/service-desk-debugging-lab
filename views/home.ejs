@@ -1,0 +1,28 @@
+<%- include('./partials/head') %>
+<body>
+    <%- include('./partials/nav') %>
+    <main>
+        <% if (user) { %>
+            <h1>Welcome, <%= user.username %>!</h1>
+            <p><a href="/dashboard">View Dashboard</a></p>
+        <% } else { %>
+            <h1>Welcome to Service Desk</h1>
+            <p>Create an account or sign in to get started.</p>
+        <% } %>
+
+        <p>Report common IT issues and share helpful solutions.</p>
+        <div class="cards">
+            <article class="card">
+                <h2>Support Tickets</h2>
+                <p>Open a ticket for an IT issue, such as a printer or Wi-Fi problem.</p>
+                <a href="/tickets" class="button">View Tickets</a>
+            </article>
+            <article class="card">
+                <h2>Knowledge Base</h2>
+                <p>Find and share instructions for common IT tasks.</p>
+                <a href="/articles" class="button">View Articles</a>
+            </article>
+        </div>
+    </main>
+</body>
+</html>

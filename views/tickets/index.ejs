@@ -1,0 +1,24 @@
+<%- include('../partials/head') %>
+<body>
+    <%- include('../partials/nav') %>
+    <main>
+        <h1>Support Tickets</h1>
+        <% if (user) { %>
+            <a href="/tickets/new" class="button">New Ticket</a>
+        <% } %>
+
+        <% if (tickets.length === 0) { %>
+            <p>No tickets yet.</p>
+        <% } %>
+        <div class="cards">
+            <% tickets.forEach((ticket) => { %>
+                <article class="card">
+                    <h2><%= ticket.subject %></h2>
+                    <p><%= ticket.location %></p>
+                    <a href="/tickets/<%= ticket._id %>">View Ticket</a>
+                </article>
+            <% }) %>
+        </div>
+    </main>
+</body>
+</html>

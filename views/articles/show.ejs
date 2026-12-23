@@ -1,0 +1,21 @@
+<%- include('../partials/head') %>
+<body>
+    <%- include('../partials/nav') %>
+    <main>
+        <h1><%= article.title %></h1>
+        <p><strong>Category:</strong> <%= article.category %></p>
+        <p class="description"><%= article.content %></p>
+
+        <% if (user) { %>
+            <div class="actions">
+                <a href="/articles/<%= article._id %>/edit" class="button">Edit</a>
+                <form action="/articles/<%= article._id %>?_method=DELETE" method="POST">
+                    <button type="submit" class="delete-button">Delete</button>
+                </form>
+            </div>
+        <% } %>
+
+        <p><a href="/articles">Back to Knowledge Base</a></p>
+    </main>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<%- include('./partials/head') %>
+<body>
+    <%- include('./partials/nav') %>
+    <main>
+        <h1><%= user.username %>'s Dashboard</h1>
+        <p>Only signed-in users can see this page.</p>
+        <p>From here, you can report issues or share IT help articles.</p>
+        <div class="actions">
+            <a href="/tickets/new" class="button">New Ticket</a>
+            <a href="/articles/new" class="button">New Article</a>
+        </div>
+    </main>
+</body>
+</html>

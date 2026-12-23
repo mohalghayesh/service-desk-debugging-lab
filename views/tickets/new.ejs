@@ -1,0 +1,20 @@
+<%- include('../partials/head') %>
+<body>
+    <%- include('../partials/nav') %>
+    <main>
+        <h1>New Ticket</h1>
+        <form action="/ticket" method="POST">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subjet" required>
+
+            <label for="location">Office / Location</label>
+            <input type="text" id="location" name="location" required>
+
+            <label for="description">Description</label>
+            <textarea id="description" name="description" required></textarea>
+
+            <button type="submit">Create Ticket</button>
+        </form>
+    </main>
+</body>
+</html>

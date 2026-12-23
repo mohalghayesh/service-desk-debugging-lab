@@ -1,0 +1,20 @@
+<%- include('../partials/head') %>
+<body>
+    <%- include('../partials/nav') %>
+    <main>
+        <h1>Edit Ticket</h1>
+        <form action="/tickets/<%= ticket._id %>?_method=PUT" method="POST">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" value="<%= ticket.subject %>" required>
+
+            <label for="location">Office / Location</label>
+            <input type="text" id="location" name="location" value="<%= ticket.location %>" required>
+
+            <label for="description">Description</label>
+            <textarea id="description" name="description" required><%= ticket.description %></textarea>
+
+            <button type="submit">Save Changes</button>
+        </form>
+    </main>
+</body>
+</html>

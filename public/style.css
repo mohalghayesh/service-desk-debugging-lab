@@ -1,0 +1,147 @@
+html {
+    --primary: #155e75;
+    --secondary: #164e63;
+    --accent: #dbeafe;
+    --background: #f1f5f9;
+    --surface: #ffffff;
+    --text: #1e293b;
+    --border: #cbd5e1;
+    --danger: #a33131;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 2rem auto;
+}
+
+a {
+    color: var(--primary);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem 5%;
+    background: var(--primary);
+}
+
+nav a {
+    color: var(--surface);
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.brand {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.nav-links, .actions, .cards {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.cards {
+    align-items: stretch;
+    margin-top: 1rem;
+}
+
+.card {
+    width: 300px;
+    max-width: 100%;
+    padding: 1.25rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+}
+
+.card h2 {
+    margin-top: 0;
+}
+
+main form {
+    max-width: 500px;
+}
+
+main form br {
+    display: none;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea {
+    display: block;
+    width: 100%;
+    padding: 0.75rem;
+    margin: 0.25rem 0 1rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    font: inherit;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+button, .button {
+    display: inline-block;
+    padding: 0.65rem 1rem;
+    color: var(--surface);
+    background: var(--primary);
+    border: none;
+    border-radius: 0.5rem;
+    font: inherit;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:hover, .button:hover {
+    background: var(--secondary);
+}
+
+nav button {
+    background: var(--surface);
+    color: var(--primary);
+}
+
+nav button:hover {
+    background: var(--accent);
+}
+
+.delete-button {
+    background: var(--danger);
+}
+
+.description {
+    white-space: pre-wrap;
+}
+
+.alert {
+    border: 1px solid var(--danger);
+    color: var(--danger);
+    padding: 1rem;
+    border-radius: 0.5rem;
+}

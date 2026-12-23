@@ -1,0 +1,24 @@
+<%- include('../partials/head') %>
+<body>
+    <%- include('../partials/nav') %>
+    <main>
+        <h1>Knowledge Base</h1>
+        <% if (user) { %>
+            <a href="/articles/new" class="button">New Article</a>
+        <% } %>
+
+        <% if (articles.length === 0) { %>
+            <p>No articles yet.</p>
+        <% } %>
+        <div class="cards">
+            <% articles.forEach((article) => { %>
+                <article class="card">
+                    <h2><%= article.title %></h2>
+                    <p><%= article.category %></p>
+                    <a href="/articles/<%= article._id %>">View Article</a>
+                </article>
+            <% }) %>
+        </div>
+    </main>
+</body>
+</html>
